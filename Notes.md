@@ -95,14 +95,13 @@ Verticale neon signs op huizen, die dan roteren door de hue en bij een hover ver
 	- De **hue** van de signs veranderen continue totdat je er met je muis overheen hovered. Dan veranderd ie naar je lievelingskleur. 
 	- Raampjes met knipperend licht
 
-![[IMG_0151.jpg]]
+![](Attachments/IMG_0151.jpg)
 
-![[IMG_0152.jpg]]
+![](Attachments/IMG_0152.jpg)
 
-![[MicrosoftTeams-image.png]]
-https://wallpaper.dog/neon-hong-kong-wallpapers
+![](Attachments/MicrosoftTeams-image.png)
 
-![[IMG_0153.jpg]]
+![](Attachments/IMG_0153.jpg)
 
 ## To Do
 - [x] Een lege pagina met de neon city als wallpaper en 3 lege slots waar onze neon signs in kunnen. 
