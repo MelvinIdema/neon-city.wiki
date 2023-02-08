@@ -103,6 +103,8 @@ Verticale neon signs op huizen, die dan roteren door de hue en bij een hover ver
 
 ![](Attachments/IMG_0153.jpg)
 
+![](Attachments/MicrosoftTeams-image-bram.png)
+
 ## To Do
 - [x] Een lege pagina met de neon city als wallpaper en 3 lege slots waar onze neon signs in kunnen. 
 - [ ] Fork de repository
